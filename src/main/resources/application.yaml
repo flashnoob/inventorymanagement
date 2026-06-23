@@ -1,0 +1,29 @@
+management:
+  endpoints:
+    web:
+      exposure:
+          include: "*"
+spring:
+  application:
+    name: InventorySystem
+  datasource:
+    url: jdbc:postgresql://localhost:5432/inventory_dev
+    username: postgres
+    password: root
+    driver-class-name:  org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      idle-timeout: 30000
+      connection-timeout: 20000
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+    ddl-auto: update
+    show-sql: true
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: dev-dm74572mqxur2jqo.us.auth0.com/issuer
