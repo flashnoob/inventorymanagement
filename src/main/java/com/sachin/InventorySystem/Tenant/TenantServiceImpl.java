@@ -2,7 +2,6 @@ package com.sachin.InventorySystem.Tenant;
 
 import com.sachin.InventorySystem.exception.DuplicateResourceException;
 import com.sachin.InventorySystem.exception.ResourceNotFoundException;
-import jakarta.persistence.EntityNotFoundException;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;

@@ -15,6 +15,12 @@ import org.springframework.web.bind.annotation.*;
 public class TenantController {
     private final TenantService tenantService;
 
+    
+    
+    TenantController(TenantService tenantService){
+    	
+    	this.tenantService=tenantService;
+    }
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public TenantResponse createTenant(
